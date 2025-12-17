@@ -26,6 +26,13 @@
   border: 1px solid #ddd;
   border-radius: 6px;
   font-size: 1rem;
+  background: #fff;        /* ensures white background */
+  color: #000;             /* ensures black text is visible */
+  outline: none; 
+}
+
+.auth-form input::placeholder {
+  color: #777;  
 }
 
 .auth-btn {
@@ -67,6 +74,26 @@
   animation: spin 0.8s linear infinite;
   margin: 0 auto 20px;
 }
+
+.password-field {
+  position: relative;
+}
+
+.password-field span {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #666;
+  user-select: none;
+}
+
+.password-field span:hover {
+  color: #000;
+}
+
 
 @keyframes spin {
   to {
